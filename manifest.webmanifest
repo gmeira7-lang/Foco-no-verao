@@ -1,0 +1,19 @@
+{
+  "name": "Foco no Verão — Treino & Evolução",
+  "short_name": "Foco no Verão",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B0E12",
+  "theme_color": "#101317",
+  "description": "Treinos, histórico e evolução com dados armazenados no aparelho.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

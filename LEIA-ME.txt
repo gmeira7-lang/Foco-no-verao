@@ -1,0 +1,22 @@
+FOCO NO VERÃO — versão Android
+
+ARQUIVOS
+- index.html: aplicativo.
+- manifest.webmanifest + sw.js + icon.svg: suporte PWA/offline.
+
+IMPORTANTE SOBRE INSTALAÇÃO
+Para instalar como PWA, publique esta pasta em uma hospedagem HTTPS (ou abra em localhost para testes).
+Abrir index.html diretamente pelo gerenciador de arquivos permite usar o app, mas não habilita instalação PWA nem service worker.
+
+DADOS E PRIVACIDADE
+- O histórico continua local no navegador/aparelho.
+- A chave de armazenamento original foi mantida para preservar os registros existentes.
+- O aplicativo cria até cinco cópias locais de recuperação da versão anterior dos dados.
+- O envio para IA é manual: o Android abre o menu de compartilhamento quando disponível.
+- A IA escolhida recebe apenas o texto/dados que você efetivamente compartilhar.
+- Exporte também um backup JSON e guarde-o fora do navegador. Cópias locais não substituem backup externo.
+
+USO
+1. Abra index.html no Chrome Android ou publique a pasta em HTTPS.
+2. Para PWA: no Chrome, abra o endereço HTTPS publicado > menu ⋮ > Instalar app / Adicionar à tela inicial.
+3. Para enviar dados: Histórico > Enviar dados para sua IA > selecione período > Compartilhar análise.
